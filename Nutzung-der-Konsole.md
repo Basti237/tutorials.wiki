@@ -1,4 +1,4 @@
-# Notizen fpr die Nutzung der Konsole
+# Notizen für die Nutzung der Konsole
 ## CygWin
   * Download und Installation
     * Download unter https://www.cygwin.com/
