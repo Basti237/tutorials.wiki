@@ -1,6 +1,6 @@
 * Home
-  * Nutzung der Konsole
+  * [Nutzung der Konsole](./Nutzung-der-Konsole)
   * [git](./git)
-  * Maven
-  * Spring
-    * Internationalisierung
+  * [Maven](./Maven)
+  * [Spring](./Spring)
+    * [Internationalisierung](./Spring-%7C-Internationalisierung)
