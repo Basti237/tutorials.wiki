@@ -1,3 +1,6 @@
+[Arbeiten mit eigenem Branch](#arbeiten-mit-eigenem-branch)
+ [[Sprin|Spring]] 
+
 # Notizen zu git
 ## Konfiguration
 * Nutzername und E-Mail konfigurieren
