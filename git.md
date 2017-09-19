@@ -10,12 +10,12 @@
 
 ## Konfiguration
 * Nutzername und E-Mail konfigurieren
-```   
+```bash
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
 * Proxy definieren (in .gitconfig)
-```Makefile
+```Ini
 # HTTP Proxy
 [http]
 	proxy = <proxy_host>:<proxy_port>
@@ -24,7 +24,7 @@ $ git config --global user.email johndoe@example.com
 	proxy = <proxy_host>:<proxy_port>
 ```
 * Shortcuts definieren (in .gitconfig)
-```Makefile
+```Ini
 # Einleiten der Shortcuts
 [alias]
 # Shortcut ohne Textausgabe
@@ -33,7 +33,7 @@ $ git config --global user.email johndoe@example.com
 	ste   = !echo = git status && git status
 ```
 * Definition von Farben (in .gitconfig)
-```Makefile
+```Ini
 [color]
 	ui = true
 [color "diff"]
@@ -49,23 +49,23 @@ $ git config --global user.email johndoe@example.com
 
 ## Arbeiten mit eigenem Branch
 * Branch auschecken
-```
+```bash
 /* Listet die Branches auf (ohne r Option nur die lokalen, mit die remote). */
 $ git branch [-r]
--- Checkt den angegebenen Brnach auschecken. */
+-- Checkt den angegebenen Branch auschecken. */
 $ git checkout <branchname>
-/* Merged den angegebenen Brnach in den aktuellen. */
-$ git merge [brnach]
-/* Historie des Brnaches anzeigen. */
+/* Merged den angegebenen Branch in den aktuellen. */
+$ git merge [branch]
+/* Historie des Branches anzeigen. */
 $ git log
 /* lokalen Branch löschen (mit -D statt -d wird das löschen erzwungen,
  * beispielsweise bei vorhandenen Commits, welche nicht gepusht wurden, notwendig). */
-$ git branch -d <brnachname>
+$ git branch -d <branchname>
 /* Löscht den angegebenen remote Branch. */
 $ git push origin --delete <branchname>
 ```
 * Status des aktuellen Stands abfragen
-```
+```bash
 /* Anzeige von gelöschten, hinzugefügten und geänderten Dateien. */
 $ git status
 /* Anzeige aller konkreten Änderungen. */
@@ -74,11 +74,11 @@ $ git diff
 $ git diff <file>
 ```
 * Alle Änderungen oder die einer einzelnen Datei verwerfen
-```
+```bash
 $ git reset [file]
 ```
 * Commits auf Branch nur am Ende (Merge-Commits nicht zwischendrinn)
-```
+```bash
 /* Uncommitede Änderungen stashen. */
 $ git stash
 /* Aktuellen Stand abholen. */
@@ -95,7 +95,7 @@ $ git stash pop
 $ git push --force
 ```
 * Commit erstellen
-```
+```bash
 /* Hizufügen zu Commit (* fügt alle Änderungen hinzu). */
 $ git add [file]
 /* Entfernt hinzugefügte datei wieder. */
@@ -104,14 +104,14 @@ $ git remove [file]
 $ git commit -m "[Beschreibung]"
 ```
 * Änderungen von remote abrufen und aktualisieren
-```
+```bash
 /* Änderungen abrufen. */
 $ git pull
 /* Lokale Änderungen an Remote senden. */
 $ git push
 ```
 * Anderen Branch in den aktuellen mergen
-```
+```bash
 /* Branch in den aktuellen mergen */
 $ git merge <branchname>
 /* Merge abbrechen */
@@ -123,7 +123,7 @@ $ git merge --abort
  * [.git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh) laden (darauf achten als `.git-prompt.sh` speichern)
  * Datei anschließend neben die `.bashrc` legen
  * In der `.bashrc` die folgenden Zeilen ergänzen
-   ```Makefile
+   ```Ini
    source ~/.git-prompt.sh
    export PS1='\[\e]0;\w\a\]\n\[\e[32m\]\u@\h \[\e[33m\]\w\[\e[0m\]$(__git_ps1 " (%s)")\n\$ '
    export GIT_PS1_SHOWDIRTYSTATE=true
@@ -134,6 +134,6 @@ $ git merge --abort
  * [.git-completion.bash](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) laden (darauf achten als `.git-completion.bash` speichern)
  * Datei anschließend neben die `.bashrc` legen
  * In der `.bashrc` die folgenden Zeilen ergänzen
-   ```Makefile
+   ```Ini
    source ~/.git-completion.bash
    ```
