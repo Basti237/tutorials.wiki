@@ -1,8 +1,14 @@
 # Dieses Projekt dient der Dokumentation hilfreicher Notizen zu unterschiedlichen Technologien.
+
+***
+
 ## Inhaltsverzeichnis
   * [[Nutzung der Konsole|Nutzung der Konsole]]
   * [[git|git]]
-  * [[git|git#arbeiten-mit-eigenem-branch]]
+    * [Konfiguration](git#konfiguration)
+    * [Arbeiten mit eigenem Branch](git#arbeiten-mit-eigenem-branch)
+    * [Anzeige des Branchnamens](git#anzeige-des-branchnamens)
+    * [Autovervollständigung](git#autovervollst%C3%A4ndigung)
   * [[Maven|Maven]]
   * [[Spring|Spring]]
     * [[Internationalisierung|Spring-Internationalisierung]]
