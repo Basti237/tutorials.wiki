@@ -6,7 +6,7 @@
 * [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Dev-Tools
-* [Postman](https://www.getpostman.com/) - Testen von REST-Schnittstellen
+* [Postman](https://www.getpostman.com/) - _Testen von REST-Schnittstellen_
 
 ## Online Tools
 * [Online Regex Tester](https://regex101.com/)
