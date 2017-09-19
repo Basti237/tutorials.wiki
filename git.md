@@ -1,7 +1,16 @@
-[Arbeiten mit eigenem Branch](#arbeiten-mit-eigenem-branch)
- [[Sprin|Spring]] 
+
+ [[Spring|Spring]] 
 
 # Notizen zu git
+
+## Inhalt
+* [Konfiguration](#konfiguration)
+* [Arbeiten mit eigenem Branch](#arbeiten-mit-eigenem-branch)
+* [Anzeige des Branchnamens](#anzeige-des-branchnamens)
+* [Autovervollständigung](#autovervollst%C3%A4ndigung)
+
+***
+
 ## Konfiguration
 * Nutzername und E-Mail konfigurieren
 ```   
@@ -120,6 +129,8 @@ $ git merge --abort
    export PS1='\[\e]0;\w\a\]\n\[\e[32m\]\u@\h \[\e[33m\]\w\[\e[0m\]$(__git_ps1 " (%s)")\n\$ '
    export GIT_PS1_SHOWDIRTYSTATE=true
    ```
+
+## Autovervollständigung
 * Autovervollständigung für git
  * [.git-completion.bash](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) laden (darauf achten als `.git-completion.bash` speichern)
  * Datei anschließend neben die `.bashrc` legen
