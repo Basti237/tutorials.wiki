@@ -95,10 +95,17 @@ $ git commit -m "[Beschreibung]"
 ```
 * Änderungen von remote abrufen und aktualisieren
 ```
-/* Äanderungen abrufen. */
+/* Änderungen abrufen. */
 $ git pull
 /* Lokale Änderungen an Remote senden. */
 $ git push
+```
+* Anderen Branch in den aktuellen mergen
+```
+/* Branch in den aktuellen mergen */
+$ git merge <branchname>
+/* Merge abbrechen */
+$ git merge --abort
 ```
 ## Anzeige des Branchnamens und Autovervollständigung
 * Anzeige des Branchnamen in Konsole neben Verzeichnis
