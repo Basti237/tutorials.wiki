@@ -3,4 +3,4 @@
   * [git](./git)
   * [Maven](./Maven)
   * [Spring](./Spring)
-    * [Internationalisierung](./Spring-%7C-Internationalisierung)
+    * [Internationalisierung](./Spring-Internationalisierung)
