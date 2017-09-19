@@ -2,6 +2,7 @@
 ## Inhaltsverzeichnis
   * [[Nutzung der Konsole|Nutzung der Konsole]]
   * [[git|git]]
+  * [[git|git#arbeiten-mit-eigenem-branch]]
   * [[Maven|Maven]]
   * [[Spring|Spring]]
     * [[Internationalisierung|Spring-Internationalisierung]]
