@@ -1,6 +1,3 @@
-
- [[Spring|Spring]] 
-
 # Notizen zu git
 
 ## Inhalt
@@ -49,6 +46,7 @@ $ git config --global user.email johndoe@example.com
 	changed = red bold
 	untracked = yellow
 ```
+
 ## Arbeiten mit eigenem Branch
 * Branch auschecken
 ```
@@ -119,7 +117,8 @@ $ git merge <branchname>
 /* Merge abbrechen */
 $ git merge --abort
 ```
-## Anzeige des Branchnamens und Autovervollständigung
+
+## Anzeige des Branchnamens
 * Anzeige des Branchnamen in Konsole neben Verzeichnis
  * [.git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh) laden (darauf achten als `.git-prompt.sh` speichern)
  * Datei anschließend neben die `.bashrc` legen
