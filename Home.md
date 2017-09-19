@@ -1,7 +1,8 @@
 # Dieses Projekt dient der Dokumentation hilfreicher Notizen zu unterschiedlichen Technologien.
 ## Inhaltsverzeichnis
-*   [Nutzung der Konsole](../Konsolennutzung)
-*   [git](./git)
-*   [maven](../Maven)
-*   [Spring](../Spring)
-*   weiteres folgt
+  * [[Nutzung der Konsole|Nutzung der Konsole]]
+  * [[git|git]]
+  * [[Maven|Maven]]
+  * [[Spring|Spring]]
+    * [[Internationalisierung|Spring-Internationalisierung]]
+  * weiteres folgt
