@@ -1,4 +1,4 @@
-# Einige weitere und nützliche Tools für die Programmierung
+# Einige nützliche Tools für die Programmierung
 
 ## IDE's
 * [Eclipse](http://www.eclipse.org/downloads/eclipse-packages/)
