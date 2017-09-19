@@ -31,7 +31,7 @@ mesages_en.properties
 Der Aufbau der Datei entspricht dabei dem normalen Aufbau einer Property-Datei, bestehend aus Key-Value-Paaren. Platzhalter werden dabei durch geschweifte Klammern und einem Index, beginnend bei null, dargestellt. Folgender Ausschnitt zeigt eine beispielhafte message.propertie Datei.
 
 ```javascript
-my.message.key.with.args: Ein Message- mit einem Platzhalter {0} und einem zweiten {1}
+my.message.key.with.args=Ein Message- mit einem Platzhalter {0} und einem zweiten {1}
 my.normal.message.key=Ein normaler Message-Key
 ```
 
