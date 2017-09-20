@@ -4,6 +4,7 @@
 
 ## Inhaltsverzeichnis
   * [[Nutzung der Konsole|Nutzung der Konsole]]
+  * [[Tool-Sammlung|Tool-Sammlung]]
   * [[git|git]]
     * [Konfiguration](git#konfiguration)
     * [Arbeiten mit eigenem Branch](git#arbeiten-mit-eigenem-branch)
