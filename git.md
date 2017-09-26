@@ -2,19 +2,31 @@
 
 ## Inhalt
 * [Konfiguration](#konfiguration)
+  * [Nutzername und E-Mail konfigurieren](#nutzername-und-e-mail-konfigurieren)
+  * [Proxy definieren](#proxy-definieren)
+  * [Shortcuts definieren](#shortcuts-definieren)
 * [Arbeiten mit eigenem Branch](#arbeiten-mit-eigenem-branch)
+  * [Branch auschecken](#branch-auschecken)
+  * [Status des aktuellen Stands abfragen](#status-des-aktuellen-stands-abfragen)
+  * [Alle Änderungen oder die einer einzelnen Datei verwerfen](#alle-%C3%84nderungen-oder-die-einer-einzelnen-datei-verwerfen)
+  * [Commits auf Branch nur am Ende](#commits-auf-branch-nur-am-ende-merge-commits-nicht-zwischendrin)
+  * [Commit erstellen](#commit-erstellen)
+  * [Änderungen von remote abrufen und aktualisieren](#%C3%84nderungen-von-remote-abrufen-und-aktualisieren)
+  * [Einzelne Commits "cherry-picken"](#einzelne-commits-aus-anderen-branches-in-den-aktuellen-branch-transportieren)
+  * [Anderen Branch in den aktuellen mergen](#anderen-branch-in-den-aktuellen-mergen)
 * [Anzeige des Branchnamens](#anzeige-des-branchnamens)
 * [Autovervollständigung](#autovervollst%C3%A4ndigung)
 
 ***
 
 ## Konfiguration
-* Nutzername und E-Mail konfigurieren
+### Nutzername und E-Mail konfigurieren
 ```bash
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
-* Proxy definieren (in .gitconfig)
+### Proxy definieren
+* in `.gitconfig`
 ```Ini
 # HTTP Proxy
 [http]
@@ -23,7 +35,8 @@ $ git config --global user.email johndoe@example.com
 [https]
 	proxy = <proxy_host>:<proxy_port>
 ```
-* Shortcuts definieren (in .gitconfig)
+### Shortcuts definieren
+* in `.gitconfig`
 ```Ini
 # Einleiten der Shortcuts
 [alias]
@@ -48,7 +61,7 @@ $ git config --global user.email johndoe@example.com
 ```
 
 ## Arbeiten mit eigenem Branch
-* Branch auschecken
+### Branch auschecken
 ```bash
 /* Listet die Branches auf (ohne r Option nur die lokalen, mit die remote). */
 $ git branch [-r]
@@ -64,7 +77,7 @@ $ git branch -d <branchname>
 /* Löscht den angegebenen remote Branch. */
 $ git push origin --delete <branchname>
 ```
-* Status des aktuellen Stands abfragen
+### Status des aktuellen Stands abfragen
 ```bash
 /* Anzeige von gelöschten, hinzugefügten und geänderten Dateien. */
 $ git status
@@ -73,11 +86,11 @@ $ git diff
 /* Anzeige der konkreten Änderungen einer Dateien. */
 $ git diff <file>
 ```
-* Alle Änderungen oder die einer einzelnen Datei verwerfen
+### Alle Änderungen oder die einer einzelnen Datei verwerfen
 ```bash
 $ git reset [file]
 ```
-* Commits auf Branch nur am Ende (Merge-Commits nicht zwischendrinn)
+### Commits auf Branch nur am Ende (Merge-Commits nicht zwischendrin)
 ```bash
 /* Uncommitede Änderungen stashen. */
 $ git stash
@@ -94,7 +107,7 @@ $ git stash pop
 /* git push mit force, um Branchhistorie neu zu schreiben. */
 $ git push --force
 ```
-* Commit erstellen
+### Commit erstellen
 ```bash
 /* Hizufügen zu Commit (* fügt alle Änderungen hinzu). */
 $ git add [file]
@@ -103,14 +116,14 @@ $ git remove [file]
 /* Commit erstellen. */
 $ git commit -m "[Beschreibung]"
 ```
-* Änderungen von remote abrufen und aktualisieren
+### Änderungen von remote abrufen und aktualisieren
 ```bash
 /* Änderungen abrufen. */
 $ git pull
 /* Lokale Änderungen an Remote senden. */
 $ git push
 ```
-* Einzelne Commits aus anderen Branches in den aktuellen Branch "transportieren"
+### Einzelne Commits aus anderen Branches in den aktuellen Branch "transportieren"
 ```bash
 /* Commit in den aktuellen mergen */
 $ git cherry-pick <commit-hash>
@@ -119,7 +132,7 @@ $ git cherry-pick --continue
 /* Cherry-Pick nach Konflikt abbrechen */
 $ git cherry-pick --abort
 ```
-* Anderen Branch in den aktuellen mergen
+### Anderen Branch in den aktuellen mergen
 ```bash
 /* Branch in den aktuellen mergen */
 $ git merge <branchname>
