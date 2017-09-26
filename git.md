@@ -110,6 +110,15 @@ $ git pull
 /* Lokale Änderungen an Remote senden. */
 $ git push
 ```
+* Einzelne Commits aus anderen Branches in den aktuellen Branch "transportieren"
+```bash
+/* Commit in den aktuellen mergen */
+$ git cherry-pick <commit-hash>
+/* Cherry-Pick nach Konflikt weiterführen */
+$ git cherry-pick --continue
+/* Cherry-Pick nach Konflikt abbrechen */
+$ git cherry-pick --abort
+```
 * Anderen Branch in den aktuellen mergen
 ```bash
 /* Branch in den aktuellen mergen */
