@@ -27,7 +27,8 @@ public class MySerializer extends JsonSerializer<HashMap<String, Map<String, Str
 }
 ```
 
-### JSON-Objekt an REST-Schnittstelle entgegen nehmen und als String weiterbehandeln. `JsonExample` ist das TransferObjekt
+### JSON-Objekt im BE als String behandeln
+* Über REST-Schnittstelle entgegen nehmen und als String weiterbehandeln => `JsonExample` ist das TransferObjekt
 ```java
 public class JsonExample {
     private Object value;
