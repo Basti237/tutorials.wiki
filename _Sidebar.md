@@ -5,4 +5,4 @@
   * [[Maven|Maven]]
   * [[Spring|Spring]]
     * [[Internationalisierung|Spring-Internationalisierung]]
-  * [[JSON-(De)Serialisierung|json]]
+  * [[JSON-(De)Serialisierung|JSON-(De)Serialisierung]]
