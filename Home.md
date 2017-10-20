@@ -11,6 +11,8 @@
     * [Anzeige des Branchnamens](git#anzeige-des-branchnamens)
     * [Autovervollständigung](git#autovervollst%C3%A4ndigung)
   * [[Maven|Maven]]
+  * [[Java-Tipps|Java-Tipps]]
   * [[Spring|Spring]]
     * [[Internationalisierung|Spring-Internationalisierung]]
+  * [[JSON-(De)Serialisierung|JSON-(De)Serialisierung]]
   * weiteres folgt
