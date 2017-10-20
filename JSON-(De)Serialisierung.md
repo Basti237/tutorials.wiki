@@ -1,4 +1,5 @@
-### Map<String, Map<String, String>> Serialisieren, wobei die Keys jeweils String-Identifier sind und der Value der inneren Map als JSON-Content anzusehen ist. Der Content kann entsprechend unter anderem wie folgt ausschauen:
+### Map<String, Map<String, String>> Serialisieren
+* Wwobei die Keys jeweils String-Identifier sind und der Value der inneren Map als JSON-Content anzusehen ist. Der Content kann entsprechend unter anderem wie folgt ausschauen:
 * `"Ein String"`
 * `50`
 * `{"key": "Mein Objekt"}`
