@@ -15,4 +15,5 @@
   * [[Spring|Spring]]
     * [[Internationalisierung|Spring-Internationalisierung]]
   * [[JSON-(De)Serialisierung|JSON-(De)Serialisierung]]
+  * [[ECMAScript-6|ECMAScript-6]]
   * weiteres folgt
