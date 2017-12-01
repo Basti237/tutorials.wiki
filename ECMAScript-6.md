@@ -10,13 +10,30 @@
   * [Difference ](#difference )
 
 ***
-
+## Arbeiten mit String
+### Include
+```javascript
+'Hello World!'.includes('World'); // true
+'Hello World!'.includes('abc'); // false
+```
+### Repeat
+```javascript
+'abc_'.repeat(3); // abc_abc_abc_
+```
+### Template Literals
+```javascript
+let name = 'Basti';
+let greeting = `Hello ${name}!`;
+let lineBreak = (`With
+two
+linebreak`);
+```
 ## JS-Objekte kopieren
 ### Arrays
 ```javascript
 /* Nutzung des Spread-Operator */
 const array = [1, 2, 3, 4];
-const copiedArray = [...a_array];
+const copiedArray = [...array];
 copiedArray === array; // false
 
 /* Nutzung der slice([begin[, end]])-Methode */
