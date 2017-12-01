@@ -1,6 +1,9 @@
 # Notizen zu ECMAScript 6
 
 ## Inhalt
+* [JS-Objekte kopieren](#js-objekte-kopieren)
+  * [Arrays](#arrays)
+  * [Objekte](#objekte)
 * [Union, Intersection, Difference von Arrays/Sets](#union-intersection-difference-von-arrayssets)
   * [Union](#union)
   * [Intersection](#intersection)
@@ -8,6 +11,30 @@
 
 ***
 
+## JS-Objekte kopieren
+### Arrays
+```javascript
+/* Nutzung des Spread-Operator */
+const array = [1, 2, 3, 4];
+const copiedArray = [...a_array];
+copiedArray === array; // false
+
+/* Nutzung der slice([begin[, end]])-Methode */
+const copiedArray2 = array.slice();
+copiedArray2 === array; // false
+```
+### Objekte
+```javascript
+/* Nutzung des Spread-Operator */
+let object = { key1: "value", key2: 23 };
+let copiedObject = { ...object };
+copiedObject === object; // false
+
+/* Nutzung von Object.assign() */
+let copiedObject2 = {};
+Object.assign(copiedObject2, object);
+copiedObject2 === object; // false
+```
 ## Union, Intersection, Difference von Arrays/Sets
 ### Union
 ```javascript
