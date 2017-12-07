@@ -9,6 +9,7 @@
   * [Branch auschecken](#branch-auschecken)
   * [Status des aktuellen Stands abfragen](#status-des-aktuellen-stands-abfragen)
   * [Alle Änderungen oder die einer einzelnen Datei verwerfen](#alle-%C3%84nderungen-oder-die-einer-einzelnen-datei-verwerfen)
+  * [Änderungen stashen](#%C3%84nderungen-stashen)
   * [Commits auf Branch nur am Ende](#commits-auf-branch-nur-am-ende-merge-commits-nicht-zwischendrin)
   * [Commit erstellen](#commit-erstellen)
   * [Änderungen von remote abrufen und aktualisieren](#%C3%84nderungen-von-remote-abrufen-und-aktualisieren)
@@ -89,6 +90,21 @@ $ git diff <file>
 ### Alle Änderungen oder die einer einzelnen Datei verwerfen
 ```bash
 $ git reset [file]
+```
+### Änderungen stashen
+```bash
+/* Stash mit Namen <name> erstellen. */
+$ git stash save "<name>"
+/* Alles Stashes auflisten. */
+$ git stash list
+/* Bestimmten Stash (n = Index) anwenden. */
+$ git stash apply stash@{n}
+/* oder mit RegEx Stash mit bestimmten Namen. */
+$ git stash apply stash^{/name}
+/* Stash an Index n löschen. */
+$ git stash drop stash@{n}
+/* Alle Stashes löschen. */
+$ git stash clear
 ```
 ### Commits auf Branch nur am Ende (Merge-Commits nicht zwischendrin)
 ```bash
