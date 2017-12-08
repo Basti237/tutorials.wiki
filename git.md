@@ -1,4 +1,6 @@
-# Notizen zu git
+<p align="center"> 
+  <img src="https://www.scm-manager.com/wp-content/uploads/2013/04/git-logo.png" width="20%">
+</p>
 
 ## Inhalt
 * [Konfiguration](#konfiguration)
@@ -18,7 +20,6 @@
 * [Anzeige des Branchnamens](#anzeige-des-branchnamens)
 * [Autovervollständigung](#autovervollst%C3%A4ndigung)
 
-***
 
 ## Konfiguration
 ### Nutzername und E-Mail konfigurieren
