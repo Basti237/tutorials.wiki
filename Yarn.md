@@ -1,5 +1,5 @@
 <p align="center"> 
-  <img src="https://heroku-blog-files.s3.amazonaws.com/posts/1488416188-yarn-logo.png" width="25%">
+  <img src="https://ih0.redbubble.net/image.270043317.1488/flat,800x800,070,f.jpg" width="25%">
 </p>
 
 # Notizen zu Yarn
