@@ -2,8 +2,6 @@
   <img src="https://storage.googleapis.com/assets-production-workshops-de/system/courses/logos/3/original.png?v=63657792662" width="33%">
 </p>
 
-# Notizen zu ECMAScript 6
-
 ## Inhalt
 * [Arbeiten mit Strings](#arbeiten-mit-strings)
   * [Template Literals](#template-literals)
