@@ -2,9 +2,16 @@
   <img src="https://ih0.redbubble.net/image.270043317.1488/flat,800x800,070,f.jpg" width="25%">
 </p>
 
-# Notizen zu Yarn
-
 Ist ein Dependency-Management Tool als Alternative zu [```npm```](https://www.npmjs.com/). Dieser ist allerdings schneller, betet einen offline Modus und nutzt das selbe Repository wie ```npm```. Somit sind sämtliche Artefakte auch über yarn nutzbar. Installationsdetails sind auf der Homepage von [```yarn```](https://yarnpkg.com/en/) zu finden.
+
+## Inhalt
+* [Neues Projekt aufsetzen](#neues-projekt-aufsetzen)
+* [Dependencies zum Projekt hinzufügen](#dependencies-zum-projekt-hinzuf%C3%BCgen)
+* [Version einer Dependency aktualisieren](#version-einer-dependency-aktualisieren)
+* [Dependency wieder löschen](#dependency-wieder-l%C3%B6schen)
+* [Alle Dependencies eines Projektes installieren](#alle-dependencies-eines-projektes-installieren)
+* [Durch yarn verwalteter Cache](#durch-yarn-verwalteter-cache)
+
 
 ## Neues Projekt aufsetzen
 ```bash
@@ -50,5 +57,3 @@ $ yarn cache list [--pattern]
 /* Cache löschen (nur bestimmte Dependency). */
 $ yarn cache clean <PackageName>
 ```
-
-https://yarnpkg.com/en/docs/cli
