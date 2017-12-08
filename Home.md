@@ -7,7 +7,7 @@
 * [[Spring|Spring]]
   * [[Internationalisierung|Spring-Internationalisierung]]
   * [[JSON-(De)Serialisierung|JSON-(De)Serialisierung]]
-* [[JavaScript]]
+* [[JavaScript|JavaScript]]
   * [[Yarn|Yarn]]
   * [[ECMAScript-6|ECMAScript-6]]
   * [[React|React]]
