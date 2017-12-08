@@ -1,5 +1,5 @@
 <p align="center"> 
-  <img src="https://upload.wikimedia.org/wikipedia/en/2/20/Pivotal_Java_Spring_Logo.png" width="25%">
+  <img src="https://upload.wikimedia.org/wikipedia/en/2/20/Pivotal_Java_Spring_Logo.png" width="33%">
 </p>
 
 
