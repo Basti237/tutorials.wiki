@@ -1,3 +1,7 @@
+<p align="center"> 
+  <img src="https://storage.googleapis.com/assets-production-workshops-de/system/courses/logos/3/original.png?v=63657792662" width="33%">
+</p>
+
 # Notizen zu ECMAScript 6
 
 ## Inhalt
@@ -101,6 +105,58 @@ copiedObject2 === object; // false
 let obj = { name: "Hans", age: 23, valid: true };
 let { name, age } = obj;
 let partitialObj = { name, age }; // { name: "Hans", age: 23 }
+
 // oder über sofort ausgeführte Funktion
 let partObj = (({ name, valid }) => ({ name, valid }))(obj) // { name: "Hans", valid: true }
+```
+
+## Funktionen
+### Arrow-Functions
+```javascript
+// Ohne Parameter
+let greeting = () => console.log("Hello World!");
+greeting(); // Hello World!
+
+// Mit Parametern. Klammern um den einzelnen Parameter sind optional!
+let double = x => 2 * x;
+double(5); // 10
+
+// Mit mehreren Parametern. Klammern sind Pflicht!
+let add = (x, y) => x + y;
+add(3, 2); // 5
+
+// Gibt die Funktion nicht direkt etwas wieder, so sind geschweifte Klammern erforderlich!
+let multiply = (x, y) => {
+  console.log(`Multiply ${x} with ${y}!`);
+  return x * y
+}
+multiply(2, 3); // 'Multiply 2 with 3!' & return 6
+```
+### Default-Werte für Parameter
+```javascript
+// Defaultwerte greifen, wenn diese nicht angegeben werden beim Funktionsaufruf.
+let multiply = (x = 1, y = 1) => {
+  console.log(`Multiply ${x} with ${y}!`);
+  return x * y
+}
+
+multiply(2); // 'Multiply 2 with 1!' & return 2
+multiply(3); // 'Multiply 1 with 3!' & return 3
+multiply(); // 'Multiply 1 with 1!' & return 1
+```
+### Benamte Parameter
+```javascript
+// Statt mehrere einzelne Parameter wird der Funktion ein Objekt übergeben
+let doSth = ( { name, age } ) => `${name} is ${age} years old!`;
+doSth('Hans', 23); // "undefined is undefined years old!"
+doSth( { name: 'Max', age: 23} ); // Max is 23 years old!
+
+// Auch mit Default Werten möglich. Im folgenden sind lediglich die Werte im Objekt optional, das Objekt selbst ist Pflicht.
+let doSthDefaults = ( { name = 'Jan', age = 30 } ) => `${name} is ${age} years old!`;
+doSthDefaults({}); // Jan is 30 years old!
+doSthDefaults();; // Uncaught TypeError: Cannot destructure property `height` of 'undefined' or 'null'.
+
+// Auch das Objekt kann als Optional gekennzeichnet werden
+doSthDefaults = ( { name = 'Moritz', age = 20 } = {} ) => `${name} is ${age} years old!`;
+doSthDefaults(); // Moritz is 20 years old!
 ```
