@@ -20,7 +20,6 @@
   * [Teilobjekt generieren](#teilobjekt-generieren)
 
 
-***
 ## Arbeiten mit Strings
 ### Template Literals
 ```javascript
