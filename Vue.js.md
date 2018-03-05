@@ -1,5 +1,5 @@
 <p align="center"> 
-  <img src="hhttps://vuejs.org/images/logo.png" width="25%">
+  <img src="https://vuejs.org/images/logo.png" width="15%">
 </p>
 
 ## Inhalt
