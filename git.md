@@ -1,7 +1,3 @@
-<p align="center"> 
-  <img src="https://www.scm-manager.com/wp-content/uploads/2013/04/git-logo.png" width="20%">
-</p>
-
 ## Inhalt
 * [Konfiguration](#konfiguration)
   * [Nutzername und E-Mail konfigurieren](#nutzername-und-e-mail-konfigurieren)
@@ -155,6 +151,18 @@ $ git cherry-pick --abort
 $ git merge <branchname>
 /* Merge abbrechen */
 $ git merge --abort
+```
+### Einzelne Datei zurücksetzen
+```bash
+git checkout HEAD -- my-file.txt
+```
+
+### Änderungen in Patch erfassen und Patch anwenden
+```bash
+/* Erstellen */
+git diff > changes.patch
+/* Anwenden */
+git apply changes.patch
 ```
 
 ## Anzeige des Branchnamens
